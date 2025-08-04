@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "admission_registeration_bannet_texts",
+  "info": {
+    "singularName": "admission-registeration-bannet-text",
+    "pluralName": "admission-registeration-bannet-texts",
+    "displayName": "Admission-registeration-bannerText"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "bannerText": {
+      "type": "string"
+    }
+  }
+}

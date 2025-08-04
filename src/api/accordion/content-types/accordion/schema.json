@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "accordions",
+  "info": {
+    "singularName": "accordion",
+    "pluralName": "accordions",
+    "displayName": "Accordion"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "listIitem": {
+      "type": "component",
+      "component": "shared.accordion-list-item",
+      "repeatable": true
+    }
+  }
+}

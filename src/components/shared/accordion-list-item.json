@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_accordion_list_items",
+  "info": {
+    "displayName": "accordion.list-item"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
